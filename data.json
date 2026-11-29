@@ -1,8 +1,8 @@
 {
   "prices": {
-    "BTC-USD": 59420.2890625,
-    "ETH-USD": 1647.4200439453125,
-    "DOGE-USD": 0.05641999840736389,
+    "BTC-USD": 59295.66015625,
+    "ETH-USD": 1645.5400390625,
+    "DOGE-USD": 0.0566600002348423,
     "^GSPC": 7297.490234375,
     "^FTSE": 10698.7998046875,
     "GC=F": 3639.60009765625,
@@ -38,9 +38,9 @@
     "^GDAXI": 25441.240234375,
     "CL=F": 83.08000183105469,
     "BZ=F": 95.44000244140625,
-    "SOL-USD": 70.48999786376953,
-    "XRP-USD": 0.9383000135421753,
-    "ADA-USD": 0.14493000507354736,
+    "SOL-USD": 70.37000274658203,
+    "XRP-USD": 0.9398000240325928,
+    "ADA-USD": 0.1456799954175949,
     "RTX": 198.47999572753906,
     "LMT": 605.8800048828125,
     "GD": 363.3599853515625,
@@ -119,9 +119,9 @@
     "SPCX": 133.58999633789062
   },
   "risks": {
-    "BTC-USD": 0.1283,
-    "ETH-USD": 0.059,
-    "DOGE-USD": 0.0236,
+    "BTC-USD": 0.1272,
+    "ETH-USD": 0.0586,
+    "DOGE-USD": 0.0237,
     "^GSPC": 0.645,
     "^FTSE": 0.6884,
     "GC=F": 0.3832,
@@ -157,9 +157,9 @@
     "^GDAXI": 0.6757,
     "CL=F": 0.4832,
     "BZ=F": 0.5673,
-    "SOL-USD": 0.0312,
-    "XRP-USD": 0.055,
-    "ADA-USD": 0.025,
+    "SOL-USD": 0.031,
+    "XRP-USD": 0.0552,
+    "ADA-USD": 0.0252,
     "RTX": 0.6363,
     "LMT": 0.6671,
     "GD": 0.6374,
@@ -239,59 +239,59 @@
   },
   "components": {
     "BTC-USD": {
-      "rsi14": 33.64,
+      "rsi14": 33.54,
       "rsi_timeframe": "weekly",
-      "change24h": -0.75,
-      "drawdown_ath": -52.37,
+      "change24h": -0.95,
+      "drawdown_ath": -52.47,
       "ath_price": 124752.5312,
-      "ath_distance_pct": 52.37,
-      "trend": 0.1108,
+      "ath_distance_pct": 52.47,
+      "trend": 0.1092,
       "volatility30": 0.4525,
-      "position": 0.2494,
-      "crystal_target": 51902.7003,
-      "crystal_1y": 51902.7003,
-      "crystal_2y": 45336.2032,
+      "position": 0.248,
+      "crystal_target": 51760.7217,
+      "crystal_1y": 51760.7217,
+      "crystal_2y": 45183.2782,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 33941.4715,
       "telescope_high": 137227.7844
     },
     "ETH-USD": {
-      "rsi14": 33.53,
+      "rsi14": 33.49,
       "rsi_timeframe": "weekly",
-      "change24h": -0.82,
-      "drawdown_ath": -65.9,
+      "change24h": -0.94,
+      "drawdown_ath": -65.94,
       "ath_price": 4831.3486,
-      "ath_distance_pct": 65.9,
-      "trend": 0.041,
+      "ath_distance_pct": 65.94,
+      "trend": 0.0402,
       "volatility30": 0.636,
-      "position": 0.0521,
-      "crystal_target": 1296.4826,
-      "crystal_1y": 1296.4826,
-      "crystal_2y": 1020.3027,
+      "position": 0.0515,
+      "crystal_target": 1294.543,
+      "crystal_1y": 1294.543,
+      "crystal_2y": 1018.4143,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 1325.2978,
       "telescope_high": 5314.4835
     },
     "DOGE-USD": {
-      "rsi14": 32.58,
+      "rsi14": 32.69,
       "rsi_timeframe": "weekly",
-      "change24h": -2.16,
-      "drawdown_ath": -87.93,
+      "change24h": -1.75,
+      "drawdown_ath": -87.87,
       "ath_price": 0.6848,
-      "ath_distance_pct": 91.76,
+      "ath_distance_pct": 91.73,
       "trend": 0.0,
-      "volatility30": 0.6268,
-      "position": 0.0052,
-      "crystal_target": 0.0434,
-      "crystal_1y": 0.0434,
-      "crystal_2y": 0.0334,
+      "volatility30": 0.6259,
+      "position": 0.0058,
+      "crystal_target": 0.0436,
+      "crystal_1y": 0.0436,
+      "crystal_2y": 0.0335,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 0.0489,
       "telescope_high": 0.514
     },
@@ -310,7 +310,7 @@
       "crystal_2y": 10921.9149,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 3219.327,
       "telescope_high": 8600.8232
     },
@@ -329,7 +329,7 @@
       "crystal_2y": 14451.3063,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 6143.5802,
       "telescope_high": 12001.6596
     },
@@ -348,7 +348,7 @@
       "crystal_2y": 6603.5943,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 1467.81,
       "telescope_high": 5850.2399
     },
@@ -367,7 +367,7 @@
       "crystal_2y": 85.1269,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 15.7959,
       "telescope_high": 126.588
     },
@@ -386,7 +386,7 @@
       "crystal_2y": 8.016,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 2.9821,
       "telescope_high": 7.4839
     },
@@ -405,7 +405,7 @@
       "crystal_2y": 795.6019,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 740.52,
       "telescope_high": 2553.3199
     },
@@ -424,7 +424,7 @@
       "crystal_2y": 466.6023,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (39 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 112.518,
       "telescope_high": 394.394
     },
@@ -443,7 +443,7 @@
       "crystal_2y": 860.4383,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (54 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 192.825,
       "telescope_high": 611.38
     },
@@ -462,7 +462,7 @@
       "crystal_2y": 327.2775,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (59 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 10.1043,
       "telescope_high": 263.164
     },
@@ -481,7 +481,7 @@
       "crystal_2y": 440.5594,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (60 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 73.638,
       "telescope_high": 312.422
     },
@@ -500,7 +500,7 @@
       "crystal_2y": 533.3955,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (54 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 75.087,
       "telescope_high": 442.882
     },
@@ -519,7 +519,7 @@
       "crystal_2y": 1137.4244,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (58 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 80.019,
       "telescope_high": 869.0
     },
@@ -538,7 +538,7 @@
       "crystal_2y": 565.7175,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (41 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 97.29,
       "telescope_high": 538.868
     },
@@ -557,7 +557,7 @@
       "crystal_2y": 2317.6799,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (20 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 59.616,
       "telescope_high": 1727.44
     },
@@ -576,7 +576,7 @@
       "crystal_2y": 2874.0569,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (16 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 341.217,
       "telescope_high": 2188.3839
     },
@@ -595,7 +595,7 @@
       "crystal_2y": 3102.5026,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (20 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 642.6,
       "telescope_high": 2564.1
     },
@@ -614,7 +614,7 @@
       "crystal_2y": 134.784,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (25 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 47.142,
       "telescope_high": 109.428
     },
@@ -633,7 +633,7 @@
       "crystal_2y": 115.3184,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (19 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 28.143,
       "telescope_high": 98.032
     },
@@ -652,7 +652,7 @@
       "crystal_2y": 975.6834,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (39 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 255.042,
       "telescope_high": 739.948
     },
@@ -671,7 +671,7 @@
       "crystal_2y": 613.0407,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (38 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 159.885,
       "telescope_high": 480.227
     },
@@ -690,7 +690,7 @@
       "crystal_2y": 2065.0799,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (45 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 43.992,
       "telescope_high": 1334.9161
     },
@@ -709,7 +709,7 @@
       "crystal_2y": 132.5183,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (46 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 20.295,
       "telescope_high": 110.11
     },
@@ -728,7 +728,7 @@
       "crystal_2y": 78.5475,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (12 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 1.809,
       "telescope_high": 146.399
     },
@@ -747,7 +747,7 @@
       "crystal_2y": 1997.1513,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (29 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 266.832,
       "telescope_high": 1587.85
     },
@@ -766,7 +766,7 @@
       "crystal_2y": 61.4975,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (12 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 31.761,
       "telescope_high": 161.601
     },
@@ -785,7 +785,7 @@
       "crystal_2y": 209.0933,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (46 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 61.5168,
       "telescope_high": 257.4858
     },
@@ -819,7 +819,7 @@
       "crystal_2y": 314.91,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (15 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 12.2967,
       "telescope_high": 521.213
     },
@@ -838,7 +838,7 @@
       "crystal_2y": 21.2802,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (13 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 2.835,
       "telescope_high": 34.177
     },
@@ -857,7 +857,7 @@
       "crystal_2y": 254.3122,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (36 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 29.277,
       "telescope_high": 461.758
     },
@@ -876,7 +876,7 @@
       "crystal_2y": 8762.4341,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 5109.1831,
       "telescope_high": 9598.6333
     },
@@ -895,7 +895,7 @@
       "crystal_2y": 102665.1805,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 23145.1734,
       "telescope_high": 79602.9781
     },
@@ -914,7 +914,7 @@
       "crystal_2y": 37762.7888,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 10777.9948,
       "telescope_high": 29449.0689
     },
@@ -933,7 +933,7 @@
       "crystal_2y": 95.9309,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 49.743,
       "telescope_high": 124.245
     },
@@ -952,64 +952,64 @@
       "crystal_2y": 116.01,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 53.028,
       "telescope_high": 130.185
     },
     "SOL-USD": {
-      "rsi14": 36.71,
+      "rsi14": 36.66,
       "rsi_timeframe": "weekly",
-      "change24h": -1.52,
-      "drawdown_ath": -73.08,
+      "change24h": -1.69,
+      "drawdown_ath": -73.13,
       "ath_price": 261.8698,
-      "ath_distance_pct": 73.08,
+      "ath_distance_pct": 73.13,
       "trend": 0.0,
-      "volatility30": 0.6108,
-      "position": 0.0555,
-      "crystal_target": 54.0795,
-      "crystal_1y": 54.0795,
-      "crystal_2y": 41.4895,
+      "volatility30": 0.611,
+      "position": 0.0549,
+      "crystal_target": 53.9908,
+      "crystal_1y": 53.9908,
+      "crystal_2y": 41.4239,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 53.3175,
       "telescope_high": 288.0567
     },
     "XRP-USD": {
-      "rsi14": 34.79,
+      "rsi14": 34.84,
       "rsi_timeframe": "weekly",
-      "change24h": -1.02,
-      "drawdown_ath": -73.61,
+      "change24h": -0.86,
+      "drawdown_ath": -73.57,
       "ath_price": 3.5558,
-      "ath_distance_pct": 73.61,
+      "ath_distance_pct": 73.57,
       "trend": 0.0,
-      "volatility30": 0.6085,
-      "position": 0.1653,
-      "crystal_target": 0.7821,
-      "crystal_1y": 0.7821,
-      "crystal_2y": 0.652,
+      "volatility30": 0.6084,
+      "position": 0.1658,
+      "crystal_target": 0.7839,
+      "crystal_1y": 0.7839,
+      "crystal_2y": 0.6538,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 0.3778,
       "telescope_high": 3.9113
     },
     "ADA-USD": {
-      "rsi14": 35.04,
+      "rsi14": 35.15,
       "rsi_timeframe": "weekly",
-      "change24h": -2.25,
-      "drawdown_ath": -88.23,
+      "change24h": -1.74,
+      "drawdown_ath": -88.17,
       "ath_price": 2.9682,
-      "ath_distance_pct": 95.12,
+      "ath_distance_pct": 95.09,
       "trend": 0.0,
-      "volatility30": 0.6757,
-      "position": 0.0019,
-      "crystal_target": 0.1114,
-      "crystal_1y": 0.1114,
-      "crystal_2y": 0.0857,
+      "volatility30": 0.6746,
+      "position": 0.0025,
+      "crystal_target": 0.112,
+      "crystal_1y": 0.112,
+      "crystal_2y": 0.0861,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 0.1286,
       "telescope_high": 1.3542
     },
@@ -1028,7 +1028,7 @@
       "crystal_2y": 307.6313,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (24 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 62.442,
       "telescope_high": 248.039
     },
@@ -1047,7 +1047,7 @@
       "crystal_2y": 892.1659,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (22 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 347.661,
       "telescope_high": 744.37
     },
@@ -1066,7 +1066,7 @@
       "crystal_2y": 564.2497,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (22 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 183.762,
       "telescope_high": 435.567
     },
@@ -1085,7 +1085,7 @@
       "crystal_2y": 861.624,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (25 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 378.063,
       "telescope_high": 844.822
     },
@@ -1104,7 +1104,7 @@
       "crystal_2y": 90.4713,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (19 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 6.3162,
       "telescope_high": 70.686
     },
@@ -1123,7 +1123,7 @@
       "crystal_2y": 384.3237,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (19 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 98.685,
       "telescope_high": 300.3
     },
@@ -1142,7 +1142,7 @@
       "crystal_2y": 2898.9644,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (21 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 1137.6,
       "telescope_high": 2494.8
     },
@@ -1161,7 +1161,7 @@
       "crystal_2y": 40.7986,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (26 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 19.431,
       "telescope_high": 59.928
     },
@@ -1180,7 +1180,7 @@
       "crystal_2y": 377.7938,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (22 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 127.854,
       "telescope_high": 314.325
     },
@@ -1199,7 +1199,7 @@
       "crystal_2y": 22085.8826,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (22 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 8550.9,
       "telescope_high": 17096.2
     },
@@ -1218,7 +1218,7 @@
       "crystal_2y": 221.0447,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (19 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 20.124,
       "telescope_high": 295.9
     },
@@ -1237,7 +1237,7 @@
       "crystal_2y": 504.4304,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (23 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 91.764,
       "telescope_high": 401.698
     },
@@ -1256,7 +1256,7 @@
       "crystal_2y": 84.3443,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (22 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 22.653,
       "telescope_high": 71.291
     },
@@ -1275,7 +1275,7 @@
       "crystal_2y": 1391.4642,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (21 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 260.919,
       "telescope_high": 1267.2769
     },
@@ -1294,7 +1294,7 @@
       "crystal_2y": 2040.3352,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (17 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 397.98,
       "telescope_high": 1757.14
     },
@@ -1313,7 +1313,7 @@
       "crystal_2y": 760.5752,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (18 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 116.28,
       "telescope_high": 583.44
     },
@@ -1332,7 +1332,7 @@
       "crystal_2y": 49.275,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (38 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 29.628,
       "telescope_high": 142.45
     },
@@ -1351,7 +1351,7 @@
       "crystal_2y": 267.48,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (30 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 84.555,
       "telescope_high": 289.41
     },
@@ -1370,7 +1370,7 @@
       "crystal_2y": 38.4413,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (18 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 13.9095,
       "telescope_high": 76.164
     },
@@ -1389,7 +1389,7 @@
       "crystal_2y": 8.43,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (18 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 3.753,
       "telescope_high": 14.058
     },
@@ -1408,7 +1408,7 @@
       "crystal_2y": 248.6455,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (22 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 75.582,
       "telescope_high": 205.975
     },
@@ -1427,7 +1427,7 @@
       "crystal_2y": 326.1938,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (24 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 120.357,
       "telescope_high": 259.072
     },
@@ -1446,7 +1446,7 @@
       "crystal_2y": 149.589,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (15 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 42.12,
       "telescope_high": 119.559
     },
@@ -1465,7 +1465,7 @@
       "crystal_2y": 74.6159,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (19 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 23.499,
       "telescope_high": 56.452
     },
@@ -1484,7 +1484,7 @@
       "crystal_2y": 134.7975,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (10 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 40.374,
       "telescope_high": 104.863
     },
@@ -1503,7 +1503,7 @@
       "crystal_2y": 312.5813,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (24 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 79.281,
       "telescope_high": 242.22
     },
@@ -1522,7 +1522,7 @@
       "crystal_2y": 4.3612,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 1.4175,
       "telescope_high": 10.648
     },
@@ -1541,7 +1541,7 @@
       "crystal_2y": 6844.4565,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 2018.7,
       "telescope_high": 13821.5
     },
@@ -1560,7 +1560,7 @@
       "crystal_2y": 431.8778,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 129.51,
       "telescope_high": 482.79
     },
@@ -1579,7 +1579,7 @@
       "crystal_2y": 16.4733,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 11.979,
       "telescope_high": 30.745
     },
@@ -1598,7 +1598,7 @@
       "crystal_2y": 562.5986,
       "crystal_source": "Model projection",
       "crystal_basis": "Long-term trend, cycle/risk position and momentum model",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 445.5,
       "telescope_high": 1031.8
     },
@@ -1617,7 +1617,7 @@
       "crystal_2y": 299.6008,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (29 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 5.4,
       "telescope_high": 229.955
     },
@@ -1636,7 +1636,7 @@
       "crystal_2y": 351.7026,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (24 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 105.813,
       "telescope_high": 362.153
     },
@@ -1655,7 +1655,7 @@
       "crystal_2y": 318.8484,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (40 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 54.963,
       "telescope_high": 361.163
     },
@@ -1674,7 +1674,7 @@
       "crystal_2y": 121.3744,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (43 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 16.317,
       "telescope_high": 155.034
     },
@@ -1693,7 +1693,7 @@
       "crystal_2y": 73.2713,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (14 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 2.79,
       "telescope_high": 90.299
     },
@@ -1712,7 +1712,7 @@
       "crystal_2y": 25.6375,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (13 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 0.3375,
       "telescope_high": 61.974
     },
@@ -1731,7 +1731,7 @@
       "crystal_2y": 32.022,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (17 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 0.3717,
       "telescope_high": 49.258
     },
@@ -1750,7 +1750,7 @@
       "crystal_2y": 110.0559,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (28 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 21.757,
       "telescope_high": 97.416
     },
@@ -1769,7 +1769,7 @@
       "crystal_2y": 420.745,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (24 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 88.128,
       "telescope_high": 318.835
     },
@@ -1788,7 +1788,7 @@
       "crystal_2y": 602.208,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (25 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 190.917,
       "telescope_high": 544.588
     },
@@ -1824,7 +1824,7 @@
       "crystal_2y": 658.4194,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (31 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 164.754,
       "telescope_high": 671.495
     },
@@ -1843,7 +1843,7 @@
       "crystal_2y": 1089.8015,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (26 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 146.196,
       "telescope_high": 1171.39
     },
@@ -1862,7 +1862,7 @@
       "crystal_2y": 155.6182,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (11 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 50.274,
       "telescope_high": 130.163
     },
@@ -1881,7 +1881,7 @@
       "crystal_2y": 918.5063,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (16 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 444.6,
       "telescope_high": 1190.75
     },
@@ -1900,7 +1900,7 @@
       "crystal_2y": 110.8705,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (19 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 36.009,
       "telescope_high": 111.76
     },
@@ -1919,7 +1919,7 @@
       "crystal_2y": 877.3457,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (49 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 50.346,
       "telescope_high": 714.362
     },
@@ -1938,7 +1938,7 @@
       "crystal_2y": 706.4289,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (47 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 38.439,
       "telescope_high": 529.727
     },
@@ -1957,7 +1957,7 @@
       "crystal_2y": 792.0356,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (20 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 54.252,
       "telescope_high": 534.38
     },
@@ -1976,7 +1976,7 @@
       "crystal_2y": 250.0875,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (28 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 92.718,
       "telescope_high": 276.122
     },
@@ -1995,7 +1995,7 @@
       "crystal_2y": 458.5345,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (29 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 126.45,
       "telescope_high": 365.508
     },
@@ -2014,7 +2014,7 @@
       "crystal_2y": 43.8983,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (22 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 2.961,
       "telescope_high": 31.559
     },
@@ -2033,7 +2033,7 @@
       "crystal_2y": 24.795,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (15 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 1.602,
       "telescope_high": 25.74
     },
@@ -2052,7 +2052,7 @@
       "crystal_2y": 42.8625,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (4 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 11.3706,
       "telescope_high": 33.286
     },
@@ -2071,7 +2071,7 @@
       "crystal_2y": 177.3138,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (31 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 71.388,
       "telescope_high": 139.964
     },
@@ -2109,7 +2109,7 @@
       "crystal_2y": 171.6,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (27 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 33.129,
       "telescope_high": 137.665
     },
@@ -2128,7 +2128,7 @@
       "crystal_2y": 77.5595,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (34 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 35.172,
       "telescope_high": 112.288
     },
@@ -2147,7 +2147,7 @@
       "crystal_2y": 856.6582,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (38 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 63.945,
       "telescope_high": 853.49
     },
@@ -2166,7 +2166,7 @@
       "crystal_2y": 114.1409,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (43 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 19.2519,
       "telescope_high": 147.3043
     },
@@ -2185,7 +2185,7 @@
       "crystal_2y": 198.5617,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (29 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 35.253,
       "telescope_high": 297.781
     },
@@ -2204,7 +2204,7 @@
       "crystal_2y": 33.7875,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (36 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 13.878,
       "telescope_high": 49.478
     },
@@ -2240,7 +2240,7 @@
       "crystal_2y": 149.94,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (30 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 65.25,
       "telescope_high": 127.391
     },
@@ -2259,7 +2259,7 @@
       "crystal_2y": 403.65,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (29 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 207.666,
       "telescope_high": 375.166
     },
@@ -2278,7 +2278,7 @@
       "crystal_2y": 238.5391,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (23 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 111.384,
       "telescope_high": 197.67
     },
@@ -2297,7 +2297,7 @@
       "crystal_2y": 7198.1649,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (15 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 3555.5157,
       "telescope_high": 6019.2
     },
@@ -2316,7 +2316,7 @@
       "crystal_2y": 2848.0253,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (22 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 1226.25,
       "telescope_high": 4356.0
     },
@@ -2335,7 +2335,7 @@
       "crystal_2y": 321.4053,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (4 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 117.261,
       "telescope_high": 280.247
     },
@@ -2354,7 +2354,7 @@
       "crystal_2y": 132.51,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (18 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 56.124,
       "telescope_high": 167.2
     },
@@ -2373,7 +2373,7 @@
       "crystal_2y": 622.3585,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (12 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 162.567,
       "telescope_high": 569.415
     },
@@ -2392,7 +2392,7 @@
       "crystal_2y": 66.3559,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (20 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 33.624,
       "telescope_high": 84.271
     },
@@ -2411,7 +2411,7 @@
       "crystal_2y": 90.1445,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (19 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 46.962,
       "telescope_high": 126.225
     },
@@ -2430,7 +2430,7 @@
       "crystal_2y": 20.201,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (19 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 7.821,
       "telescope_high": 19.184
     },
@@ -2449,7 +2449,7 @@
       "crystal_2y": 345.9311,
       "crystal_source": "Analyst consensus",
       "crystal_basis": "Yahoo Finance analyst consensus (38 analysts)",
-      "crystal_updated": "2026-11-28",
+      "crystal_updated": "2026-11-29",
       "telescope_low": 97.443,
       "telescope_high": 232.529
     }
@@ -2457,12 +2457,12 @@
   "errors": {
     "KSP.L": "fetch failed None"
   },
-  "updated": "2026-11-28T18:49:30.568091+00:00",
-  "last_successful_update": "2026-11-28T18:50:53.152526+00:00",
+  "updated": "2026-11-29T00:06:48.887159+00:00",
+  "last_successful_update": "2026-11-29T00:08:01.427196+00:00",
   "model_version": "V73",
   "fear_greed": {
-    "value": 10,
+    "value": 11,
     "classification": "Extreme Fear",
-    "updated": "2026-11-28T00:00:00+00:00"
+    "updated": "2026-11-29T00:00:00+00:00"
   }
 }
